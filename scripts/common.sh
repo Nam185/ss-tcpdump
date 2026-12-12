@@ -18,7 +18,8 @@ libpcap_for() {
   case "$1" in
     4.9.2|4.9.3) echo 1.8.0 ;;
     4.99.7)      echo 1.10.7 ;;
-    *) echo "Phiên bản không hỗ trợ: $1 (dùng 4.9.2, 4.9.3 hoặc 4.99.7)" >&2; return 1 ;;
+    injected)    echo 1.10.7 ;;   # injected/tcpdump-4.99.7: bản 4.99.7 đã cấy lỗi
+    *) echo "Phiên bản không hỗ trợ: $1 (dùng 4.9.2, 4.9.3, 4.99.7 hoặc injected)" >&2; return 1 ;;
   esac
 }
 

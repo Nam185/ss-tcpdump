@@ -5,7 +5,7 @@ set -euo pipefail
 SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
 
 PKGS=(build-essential clang flex bison autoconf automake git curl xz-utils
-      lcov valgrind cppcheck clang-tools afl++)
+      lcov valgrind cppcheck clang-tools afl++ zzuf)
 $SUDO apt-get update
 $SUDO apt-get install -y "${PKGS[@]}"
 # Runtime của ASan/MSan cho clang: Ubuntu 24.04 và Kali tách ra gói riêng; Ubuntu 22.04 đã có sẵn.
@@ -19,6 +19,15 @@ else
   echo "[!] clang chưa có runtime ASan: cài gói libclang-rt-<số phiên bản clang>-dev, ví dụ libclang-rt-18-dev"
 fi
 rm -rf "$t"
+
+# HonggFuzz (người 2): thử gói apt, không có thì build từ mã nguồn vào ~/honggfuzz.
+if ! command -v honggfuzz >/dev/null; then
+  $SUDO apt-get install -y honggfuzz 2>/dev/null || {
+    $SUDO apt-get install -y libunwind-dev binutils-dev libblocksruntime-dev
+    git clone --depth 1 https://github.com/google/honggfuzz "$HOME/honggfuzz" && make -C "$HOME/honggfuzz" -j"$(nproc)"
+    echo "[!] Thêm vào ~/.bashrc rồi mở lại terminal:  export PATH=\$HOME/honggfuzz:\$HOME/honggfuzz/hfuzz_cc:\$PATH"
+  }
+fi
 
 echo
 echo "Đã cài: ${PKGS[*]}"
