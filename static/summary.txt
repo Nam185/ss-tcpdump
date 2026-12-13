@@ -1,0 +1,4 @@
+cppcheck: 40 cảnh báo, 151s
+scan-build: 156 cảnh báo, 19s
+--- cảnh báo nằm trong 5 file có lỗi cấy (vrrp, tftp, syslog, rip, ntp):
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ntp.c:414: error: uninitvar: Uninitialized variable: _u
