@@ -1,0 +1,31 @@
+Lần chạy: aflpp_4.99.7_noasan_run2
+Người chạy: ChuAn
+Bắt đầu: 2026-12-12 16:57 (giờ của VM)
+Kết thúc: 2026-12-12 18:57
+Thời lượng: 2.00 giờ (run_time 7200 giây; yêu cầu 7200 giây) - HOÀN CHỈNH
+Số nhân CPU dùng: 1 (nhân 2)
+Seed corpus: seeds/corpus-v1 (723 file); corpus-v1 khớp seeds/corpus-v1.sha256
+Tốc độ trung bình: 1011.6 exec/s
+Crash thô: 0 (hang thô: 0)
+Lỗi duy nhất sau khi gộp: <số> (bug_id trong triage/bugs.csv: ...)
+Thời gian tới crash đầu tiên: chưa có crash
+Coverage: xem results/coverage/4.99.7/aflpp_4.99.7_noasan_run2/summary.txt (chạy coverage/measure.sh)
+Output đầy đủ trên Drive: 02_runs/aflpp_4.99.7_noasan_run2.tar.gz
+Ghi chú:
+=== KHỐI TỰ ĐỘNG BẮT ĐẦU (run_official.sh, số liệu lấy từ fuzzer_stats) ===
+Trạng thái: HOÀN CHỈNH (ghi lúc 2026-12-12 18:57:38)
+Bắt đầu thực tế: 2026-12-12T16:57:32+00:00
+Kết thúc thực tế: 2026-12-12T18:57:38+00:00
+Phiên bản AFL++: ++4.09c
+Thời lượng chạy (run_time): 7200 giây (yêu cầu: 7200 giây)
+Số lần thực thi (execs_done): 7283681
+Tốc độ trung bình (execs_done / run_time): 1011.6 exec/s
+Corpus hiện tại (corpus_count): 11788
+Số vòng đã xong (cycles_done): 0
+Độ phủ bitmap theo AFL++ (bitmap_cvg, KHÔNG phải gcov): 38.63%
+Crash thô (saved_crashes): 0
+Hang thô (saved_hangs): 0
+Thời gian tới crash đầu tiên: chưa có crash
+Seed bị AFL++ bỏ qua ở dry run: 0 crash, 0 timeout (danh sách: seed_skipped.txt)
+Binary: bin/tcpdump-4.99.7-aflplain; seed: seeds/corpus-v1 (723 file); corpus-v1 khớp seeds/corpus-v1.sha256; nhân CPU: 2
+=== KHỐI TỰ ĐỘNG KẾT THÚC ===

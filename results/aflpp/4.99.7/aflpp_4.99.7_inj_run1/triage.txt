@@ -1,0 +1,158 @@
+== id:000000,sig:06,src:000284,time:17069,execs:11696,op:havoc,rep:7
+==4943==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000216 at pc 0x5c43a8ea7e2d bp 0x7ffca311d810 sp 0x7ffca311d808
+    #0 0x5c43a8ea7e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000001,sig:06,src:000284,time:35331,execs:18137,op:havoc,rep:3
+==4951==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000216 at pc 0x621547999e2d bp 0x7ffe6b25b2f0 sp 0x7ffe6b25b2e8
+    #0 0x621547999e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000002,sig:06,src:000425,time:44308,execs:22173,op:havoc,rep:15
+==4961==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x636c69d4ce2d bp 0x7ffe6917b0d0 sp 0x7ffe6917b0c8
+    #0 0x636c69d4ce2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000003,sig:06,src:000425,time:46224,execs:23203,op:havoc,rep:4
+==4969==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x5bc63a2c6e2d bp 0x7ffdf0f1f0f0 sp 0x7ffdf0f1f0e8
+    #0 0x5bc63a2c6e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000004,sig:06,src:000425,time:49266,execs:24778,op:havoc,rep:11
+==4977==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x619ad0982e2d bp 0x7ffc5a457390 sp 0x7ffc5a457388
+    #0 0x619ad0982e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000005,sig:06,src:000426,time:102438,execs:45645,op:havoc,rep:4
+==4985==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x6236007f3e2d bp 0x7ffd013d63d0 sp 0x7ffd013d63c8
+    #0 0x6236007f3e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000006,sig:06,src:000265,time:114469,execs:50348,op:havoc,rep:4
+==4993==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x575a145aae2d bp 0x7fff44720330 sp 0x7fff44720328
+    #0 0x575a145aae2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000007,sig:06,src:000053,time:247137,execs:89366,op:havoc,rep:4
+==5001==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000276 at pc 0x5d3deec70e2d bp 0x7ffcf974d7d0 sp 0x7ffcf974d7c8
+mã thoát: 137
+== id:000008,sig:06,src:000064,time:412681,execs:148162,op:havoc,rep:4
+==5008==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000176 at pc 0x6076181a3e2d bp 0x7ffe7cc6fbb0 sp 0x7ffe7cc6fba8
+    #0 0x6076181a3e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000009,sig:06,src:000064,time:417399,execs:149899,op:havoc,rep:1
+==5016==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000156 at pc 0x63b27372ce2d bp 0x7ffcfa0b3a90 sp 0x7ffcfa0b3a88
+    #0 0x63b27372ce2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000010,sig:06,src:000226,time:1355970,execs:298627,op:havoc,rep:5
+==5025==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x63cb30bd1e2d bp 0x7fff95dbce90 sp 0x7fff95dbce88
+    #0 0x63cb30bd1e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000011,sig:06,src:000226,time:1357973,execs:298986,op:havoc,rep:12
+==5033==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x59825dc35e2d bp 0x7ffcf958deb0 sp 0x7ffcf958dea8
+    #0 0x59825dc35e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000012,sig:06,src:000226,time:1369066,execs:301076,op:havoc,rep:7
+==5044==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x5824d64ece2d bp 0x7ffca47935d0 sp 0x7ffca47935c8
+    #0 0x5824d64ece2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000013,sig:06,src:000226,time:1370756,execs:301674,op:havoc,rep:12
+==5052==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x57e40e377e2d bp 0x7ffcbcced530 sp 0x7ffcbcced528
+    #0 0x57e40e377e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000014,sig:06,src:000226,time:1373632,execs:302672,op:havoc,rep:13
+==5060==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x5649d1628e2d bp 0x7fffa14eacf0 sp 0x7fffa14eace8
+    #0 0x5649d1628e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000015,sig:06,src:000226,time:1382914,execs:306123,op:havoc,rep:10
+==5068==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x6517a287de2d bp 0x7fff7e13ec90 sp 0x7fff7e13ec88
+    #0 0x6517a287de2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000016,sig:06,src:000226,time:1385406,execs:307384,op:havoc,rep:11
+==5076==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x55a0aa337e2d bp 0x7ffe8aabad70 sp 0x7ffe8aabad68
+    #0 0x55a0aa337e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000017,sig:06,src:000226,time:1392209,execs:310677,op:havoc,rep:16
+==5084==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000001b6 at pc 0x57b349c0be2d bp 0x7ffc60a4f0d0 sp 0x7ffc60a4f0c8
+mã thoát: 137
+== id:000018,sig:06,src:001677,time:1574656,execs:390028,op:havoc,rep:4
+==5091==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000156 at pc 0x56c3e8ebee2d bp 0x7ffd1958f110 sp 0x7ffd1958f108
+    #0 0x56c3e8ebee2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000019,sig:06,src:000034,time:1642023,execs:417378,op:havoc,rep:3
+==5099==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000006d6 at pc 0x6517afa41e2d bp 0x7fffb24e53f0 sp 0x7fffb24e53e8
+    #0 0x6517afa41e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000020,sig:06,src:000034,time:1661931,execs:422140,op:havoc,rep:6
+==5107==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000003f6 at pc 0x64893f6e0e2d bp 0x7ffe73d81ab0 sp 0x7ffe73d81aa8
+    #0 0x64893f6e0e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000021,sig:06,src:000034,time:1680267,execs:427077,op:havoc,rep:6
+==5115==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000006f6 at pc 0x64d7927ece2d bp 0x7ffceb3135f0 sp 0x7ffceb3135e8
+    #0 0x64d7927ece2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000022,sig:06,src:000015,time:3018816,execs:579151,op:havoc,rep:3
+==5123==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000156 at pc 0x5d87770ebe2d bp 0x7ffd5c96c2b0 sp 0x7ffd5c96c2a8
+    #0 0x5d87770ebe2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000023,sig:06,src:000275,time:3426479,execs:741560,op:havoc,rep:3
+==5131==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x564a98bc7e2d bp 0x7fff784a00b0 sp 0x7fff784a00a8
+    #0 0x564a98bc7e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000024,sig:06,src:000235,time:3591213,execs:810961,op:havoc,rep:2
+==5139==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000176 at pc 0x566dbb7b0e2d bp 0x7fff729c5150 sp 0x7fff729c5148
+    #0 0x566dbb7b0e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000025,sig:06,src:002018,time:3621670,execs:823022,op:havoc,rep:6
+==5147==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000c36 at pc 0x558798c2ae2d bp 0x7ffdef79a850 sp 0x7ffdef79a848
+    #0 0x558798c2ae2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000026,sig:06,src:000383,time:3849847,execs:903961,op:havoc,rep:2
+==5155==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000005b6 at pc 0x58ae3e4c0e2d bp 0x7ffde93ee210 sp 0x7ffde93ee208
+    #0 0x58ae3e4c0e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000027,sig:06,src:000017,time:4079167,execs:984821,op:havoc,rep:1
+==5163==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000276 at pc 0x5e8ec7c3ee2d bp 0x7ffda7bf5790 sp 0x7ffda7bf5788
+    #0 0x5e8ec7c3ee2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000028,sig:06,src:000017,time:4094266,execs:989903,op:havoc,rep:1
+==5171==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000356 at pc 0x617c8d2b5e2d bp 0x7ffe5766cc30 sp 0x7ffe5766cc28
+    #0 0x617c8d2b5e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000029,sig:06,src:004087,time:4180772,execs:1024190,op:havoc,rep:16
+==5179==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000236 at pc 0x595a24ad7e2d bp 0x7ffffb7995d0 sp 0x7ffffb7995c8
+    #0 0x595a24ad7e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000030,sig:06,src:000702,time:4864733,execs:1117932,op:havoc,rep:1
+==5187==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x57c561746e2d bp 0x7ffd160239f0 sp 0x7ffd160239e8
+    #0 0x57c561746e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000031,sig:06,src:000018,time:5250874,execs:1252093,op:havoc,rep:2
+==5195==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000002b6 at pc 0x5adc99a2ce2d bp 0x7fff9115ae50 sp 0x7fff9115ae48
+    #0 0x5adc99a2ce2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000032,sig:06,src:000069,time:5716303,execs:1412037,op:havoc,rep:2
+==5203==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000a36 at pc 0x5d60e00c4e2d bp 0x7ffca6067590 sp 0x7ffca6067588
+    #0 0x5d60e00c4e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000033,sig:06,src:000389,time:6037557,execs:1518259,op:havoc,rep:5
+==5211==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x5020000001b6 at pc 0x5887b88dbe2d bp 0x7fff8d337f10 sp 0x7fff8d337f08
+    #0 0x5887b88dbe2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000034,sig:06,src:000321,time:6175946,execs:1578157,op:havoc,rep:5
+==5220==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000216 at pc 0x5587f1772e2d bp 0x7ffd17753a50 sp 0x7ffd17753a48
+    #0 0x5587f1772e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000035,sig:06,src:002245,time:6207438,execs:1590671,op:havoc,rep:3
+==5228==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x649795d93e2d bp 0x7fffc5c891b0 sp 0x7fffc5c891a8
+    #0 0x649795d93e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000036,sig:06,src:000038,time:6620918,execs:1752533,op:havoc,rep:1
+==5236==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000516 at pc 0x5e84041f5e2d bp 0x7ffddc022a10 sp 0x7ffddc022a08
+    #0 0x5e84041f5e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000037,sig:06,src:000271,time:7032039,execs:1902663,op:havoc,rep:4
+==5244==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000156 at pc 0x5681af267e2d bp 0x7ffed8889770 sp 0x7ffed8889768
+    #0 0x5681af267e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000038,sig:06,src:000234,time:7088070,execs:1924346,op:havoc,rep:8
+==5252==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000156 at pc 0x5ca843917e2d bp 0x7ffc58623510 sp 0x7ffc58623508
+    #0 0x5ca843917e2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
+== id:000039,sig:06,src:002242,time:7170945,execs:1953195,op:havoc,rep:7
+==5260==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x502000000196 at pc 0x5cc851d9ce2d bp 0x7ffc44d681d0 sp 0x7ffc44d681c8
+    #0 0x5cc851d9ce2c in vrrp_print /home/vboxuser/ss-tcpdump/build/4.99.7-injected-afl/tcpdump/./print-vrrp.c:116:80
+mã thoát: 1
