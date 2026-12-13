@@ -1,0 +1,5 @@
+File crash đã kiểm: 753
+Lỗi khác nhau (loại lỗi | vị trí | số file | 1 file mẫu):
+  heap-buffer-overflow print-tftp.c:119 | 91 file | zzuf-seed101186-5644s.pcap
+  heap-buffer-overflow print-vrrp.c:116 | 519 file | zzuf-seed100484-5583s.pcap
+  heap-use-after-free print-syslog.c:109 | 143 file | zzuf-seed101178-5643s.pcap
