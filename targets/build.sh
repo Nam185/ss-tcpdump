@@ -13,9 +13,9 @@ PCAP_VER="$(libpcap_for "$VER")"
 case "$VARIANT" in
   plain) CC_DEFAULT=clang;          FLAGS="-g -O2" ;;
   # Không tối ưu, cho Valgrind: -O2 có thể xoá mất đoạn mã lỗi nên Valgrind không thấy.
-  debug) CC_DEFAULT=clang;          FLAGS="-g -O0" ;;
+  debug) CC_DEFAULT=clang;          FLAGS="-gdwarf-4 -O0" ;;
   # ASan + UBSan; bỏ kiểm tra alignment vì tcpdump đọc dữ liệu không căn lề có chủ đích trên x86 (gây nhiễu).
-  asan)  CC_DEFAULT=clang;          FLAGS="-g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize=alignment" ;;
+  asan)  CC_DEFAULT=clang;          FLAGS="-g -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize=alignment -fno-pie -no-pie" ;;
   # Bản đo độ phủ, dùng gcc để khớp với gcov/lcov.
   cov)   CC_DEFAULT=gcc;            FLAGS="-g -O0 --coverage" ;;
   # Bản cho AFL++ kèm ASan (vai 2). Cần afl-clang-fast.

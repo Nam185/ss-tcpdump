@@ -1,5 +1,2 @@
 file                                     ASan                         Valgrind                    
-zzuf-seed100484-5583s.pcap               heap-buffer-overflow         không thấy               
-zzuf-seed101178-5643s.pcap               heap-use-after-free          không thấy               
-zzuf-seed101186-5644s.pcap               heap-buffer-overflow         không thấy               
-Tổng thời gian: ASan 361 ms, Valgrind 56 ms
+Tổng thời gian: ASan 0 ms, Valgrind 0 ms
