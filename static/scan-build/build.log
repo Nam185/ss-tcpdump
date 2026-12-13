@@ -1,0 +1,704 @@
+scan-build: Using '/usr/lib/llvm-18/bin/clang' for static analysis
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./fptype.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./tcpdump.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./addrtoname.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./addrtostr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./af.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./ascii_strcasecmp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./checksum.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./gmpls.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./in_cksum.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./ipproto.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./l2vpn.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./cpack.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./machdep.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./netdissect.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./netdissect-alloc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./nlpid.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./ntp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./oui.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./parsenfsfh.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-802_11.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-802_15_4.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ah.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ahcp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-aodv.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-aoe.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ap1394.c
+./addrtostr.c:83:6: warning: Value stored to 'non_zerop' is never read [deadcode.DeadStores]
+   83 |             non_zerop = 1;
+      |             ^           ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-arcnet.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-arista.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-arp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ascii.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-atalk.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-atm.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-babel.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-bcm-li.c
+./print-aoe.c:190:2: warning: Value stored to 'cp' is never read [deadcode.DeadStores]
+  190 |         cp += 2;
+      |         ^     ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-beep.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-bfd.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-bgp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-bootp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-brcmtag.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-bt.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-calm-fast.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-carp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-cdp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-cfm.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-chdlc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-cip.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-cnfp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-dccp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-decnet.c
+./print-babel.c:707:17: warning: Value stored to 'parsed_len' is never read [deadcode.DeadStores]
+  707 |                 parsed_len += rc;
+      |                 ^             ~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-dhcp6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-domain.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-dsa.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-dtp.c
+./print-bootp.c:987:5: warning: Value stored to 'first' is never read [deadcode.DeadStores]
+  987 |                                 first = 1;
+      |                                 ^       ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-dvmrp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-eap.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-egp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-eigrp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-enc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-esp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ether.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-fddi.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-forces.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-fr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-frag6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ftp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-geneve.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-geonet.c
+./print-domain.c:653:2: warning: Value stored to 'cp' is never read [deadcode.DeadStores]
+  653 |         cp += 2;
+      |         ^     ~
+./print-domain.c:766:3: warning: Value stored to 'cp' is never read [deadcode.DeadStores]
+  766 |                 cp += 4;
+      |                 ^     ~
+./print-domain.c:894:3: warning: Value stored to 'cp' is never read [deadcode.DeadStores]
+  894 |                 cp += 2;
+      |                 ^     ~
+3 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-gre.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-hncp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-hsrp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-http.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-icmp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-icmp6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-igmp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-igrp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ip-demux.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ip.c
+./print-bgp.c:744:9: warning: Value stored to 'pptr' is never read [deadcode.DeadStores]
+  744 |         pptr += (addr_length >> 3);
+      |         ^       ~~~~~~~~~~~~~~~~~~
+./print-bgp.c:1274:9: warning: Value stored to 'pptr' is never read [deadcode.DeadStores]
+ 1274 |         pptr += 12;
+      |         ^       ~~
+./print-bgp.c:1275:9: warning: Value stored to 'tlen' is never read [deadcode.DeadStores]
+ 1275 |         tlen -= 12;
+      |         ^       ~~
+./print-bgp.c:1410:5: warning: Value stored to 'itemlen' is never read [deadcode.DeadStores]
+ 1410 |     itemlen -= 4;
+      |     ^          ~
+./print-bgp.c:2197:21: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 2197 |                     tptr += tnhlen;
+      |                     ^       ~~~~~~
+./print-bgp.c:2198:21: warning: Value stored to 'tlen' is never read [deadcode.DeadStores]
+ 2198 |                     tlen -= tnhlen;
+      |                     ^       ~~~~~~
+./print-bgp.c:2199:21: warning: Value stored to 'tnhlen' is never read [deadcode.DeadStores]
+ 2199 |                     tnhlen = 0;
+      |                     ^        ~
+./print-bgp.c:2422:17: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 2422 |                 tptr += len;
+      |                 ^       ~~~
+./print-bgp.c:2433:17: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 2433 |                 tptr += len;
+      |                 ^       ~~~
+./print-bgp.c:2459:17: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 2459 |                 tptr += len;
+      |                 ^       ~~~
+10 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ip6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ip6opts.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ipcomp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ipfc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ipnet.c
+./print-icmp.c:335:2: warning: Value stored to 'ip' is never read [deadcode.DeadStores]
+  335 |         ip = (const struct ip *)bp2;
+      |         ^    ~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ipoib.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ipx.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-isakmp.c
+./print-ip-demux.c:44:2: warning: Value stored to 'advance' is never read [deadcode.DeadStores]
+   44 |         advance = 0;
+      |         ^         ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-isoclns.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-juniper.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-krb.c
+./print-ip6.c:402:4: warning: Value stored to 'found_extension_header' is never read [deadcode.DeadStores]
+  402 |                         found_extension_header = 1;
+      |                         ^                        ~
+./print-ip6.c:403:4: warning: Value stored to 'nh' is never read [deadcode.DeadStores]
+  403 |                         nh = GET_U_1(cp);
+      |                         ^    ~~~~~~~~~~~
+2 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-l2tp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lane.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ldp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lisp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-llc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lldp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lmp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-loopback.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lspping.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lwapp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-lwres.c
+./print-l2tp.c:507:25: warning: Value stored to 'dat' is never read [deadcode.DeadStores]
+  507 |         val = GET_BE_U_4(dat); dat += 4; length -= 4;
+      |                                ^      ~
+./print-l2tp.c:507:35: warning: Value stored to 'length' is never read [deadcode.DeadStores]
+  507 |         val = GET_BE_U_4(dat); dat += 4; length -= 4;
+      |                                          ^         ~
+./print-l2tp.c:534:25: warning: Value stored to 'dat' is never read [deadcode.DeadStores]
+  534 |         val = GET_BE_U_4(dat); dat += 4; length -= 4;
+      |                                ^      ~
+./print-l2tp.c:534:35: warning: Value stored to 'length' is never read [deadcode.DeadStores]
+  534 |         val = GET_BE_U_4(dat); dat += 4; length -= 4;
+      |                                          ^         ~
+4 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-m3ua.c
+./print-juniper.c:1327:13: warning: Value stored to 'tlv_value' is never read [deadcode.DeadStores]
+ 1327 |             tlv_value = 0;
+      |             ^           ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-macsec.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-mobile.c
+./print-ldp.c:488:2: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+  488 |         tptr+=4;
+      |         ^     ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-mobility.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-mpcp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-mpls.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-mptcp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-msdp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-msnlb.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-nflog.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-nfs.c
+./print-802_15_4.c:859:5: warning: Value stored to 'ptr' is never read [deadcode.DeadStores]
+  859 |                                 ptr += ulen * 2;
+      |                                 ^      ~~~~~~~~
+./print-802_15_4.c:1591:2: warning: Value stored to 'caplen' is never read [deadcode.DeadStores]
+ 1591 |         caplen -= 1;
+      |         ^         ~
+./print-802_15_4.c:1592:2: warning: Value stored to 'p' is never read [deadcode.DeadStores]
+ 1592 |         p += 1;
+      |         ^    ~
+./print-802_15_4.c:1888:2: warning: Value stored to 'src_pan' is never read [deadcode.DeadStores]
+ 1888 |         src_pan = 0;
+      |         ^         ~
+./print-802_15_4.c:1889:2: warning: Value stored to 'dst_pan' is never read [deadcode.DeadStores]
+ 1889 |         dst_pan = 0;
+      |         ^         ~
+5 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-nsh.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ntp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-null.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-olsr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-openflow-1.0.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-openflow-1.3.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-openflow.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ospf.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ospf6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pflog.c
+./print-isakmp.c:970:3: warning: Value stored to 't' is never read [deadcode.DeadStores]
+  970 |                 t = GET_U_1(p + 2);
+      |                 ^   ~~~~~~~~~~~~~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pgm.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pim.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pktap.c
+./tcpdump.c:1097:18: warning: Use of memory allocated with size zero [unix.Malloc]
+ 1090 |         buf = (char *)malloc(len);
+      |                       ~~~~~~~~~~~
+ 1091 |         if (buf == NULL)
+ 1092 |                 error("%s: malloc", __func__);
+ 1093 | 
+ 1094 |         p = argv;
+ 1095 |         dst = buf;
+ 1096 |         while ((src = *p++) != NULL) {
+ 1097 |                 while ((*dst++ = *src++) != '\0')
+      |                                ^
+./tcpdump.c:1101:10: warning: Use of memory allocated with size zero [unix.Malloc]
+ 1090 |         buf = (char *)malloc(len);
+      |                       ~~~~~~~~~~~
+ 1091 |         if (buf == NULL)
+ 1092 |                 error("%s: malloc", __func__);
+ 1093 | 
+ 1094 |         p = argv;
+ 1095 |         dst = buf;
+ 1096 |         while ((src = *p++) != NULL) {
+ 1097 |                 while ((*dst++ = *src++) != '\0')
+ 1098 |                         ;
+ 1099 |                 dst[-1] = ' ';
+ 1100 |         }
+ 1101 |         dst[-1] = '\0';
+      |                 ^
+2 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ppi.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ppp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pppoe.c
+./print-isoclns.c:1907:3: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 1907 |                 tptr+=5;
+      |                 ^     ~
+./print-isoclns.c:1908:3: warning: Value stored to 'subl' is never read [deadcode.DeadStores]
+ 1908 |                 subl-=5;
+      |                 ^     ~
+./print-isoclns.c:1913:3: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+ 1913 |                 tptr+=6;
+      |                 ^     ~
+./print-isoclns.c:1914:3: warning: Value stored to 'subl' is never read [deadcode.DeadStores]
+ 1914 |                 subl-=6;
+      |                 ^     ~
+4 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-pptp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ptp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-radius.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-raw.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-realtek.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-resp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rip.c
+./print-ospf6.c:434:2: warning: Value stored to 'lsa_length' is never read [deadcode.DeadStores]
+  434 |         lsa_length -= wordlen * 4;
+      |         ^             ~~~~~~~~~~~
+./print-ospf6.c:634:4: warning: Value stored to 'lsa_length' is never read [deadcode.DeadStores]
+  634 |                         lsa_length -= sizeof (uint32_t);
+      |                         ^             ~~~~~~~~~~~~~~~~~
+./print-ospf6.c:637:4: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+  637 |                         tptr += sizeof(uint32_t);
+      |                         ^       ~~~~~~~~~~~~~~~~
+3 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ripng.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rpki-rtr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rsvp.c
+./print-nfs.c:730:4: warning: Value stored to 'dp' is never read [deadcode.DeadStores]
+  730 |                         dp += 2;
+      |                         ^     ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rt6.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rtsp.c
+./print-ptp.c:505:5: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  505 |     bp += 4;
+      |     ^     ~
+./print-ptp.c:539:5: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  539 |     bp += 2;
+      |     ^     ~
+./print-ptp.c:616:5: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  616 |     bp += 1;
+      |     ^     ~
+./print-ptp.c:648:5: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  648 |     bp = print_field(ndo, "reserved:", PTP_UCHAR_LEN, bp, len, PTP_TRUE);
+      |     ^    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+4 warnings generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-rx.c
+./print-pim.c:927:3: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  927 |                 bp += advance; len -= advance;
+      |                 ^     ~~~~~~~
+./print-pim.c:927:18: warning: Value stored to 'len' is never read [deadcode.DeadStores]
+  927 |                 bp += advance; len -= advance;
+      |                                ^      ~~~~~~~
+./print-pim.c:1209:4: warning: Value stored to 'len' is never read [deadcode.DeadStores]
+ 1209 |                         len -= 8;
+      |                         ^      ~
+3 warnings generated.
+./print-ospf.c:632:2: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+  632 |         tptr = (const uint8_t *)lsap->lsa_un.un_unknown; /* squelch compiler warnings */
+      |         ^      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sctp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sflow.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sip.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sl.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sll.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-slow.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-smtp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-snmp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-someip.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-ssh.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-stp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sunatm.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-sunrpc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-symantec.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-syslog.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-tcp.c
+./print-someip.c:131:5: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+  131 |     bp += 1;
+      |     ^     ~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-telnet.c
+./print-sctp.c:516:24: warning: Although the value stored to 'chunkDescPtr' is used in the enclosing expression, the value is never actually read from 'chunkDescPtr' [deadcode.DeadStores]
+  516 |   for (chunkCount = 0, chunkDescPtr = (const struct sctpChunkDesc *)bp;
+      |                        ^              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-tftp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-timed.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-tipc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-token.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-udld.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-udp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-unsupported.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-usb.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vjc.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vqp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vrrp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vsock.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vtp.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vxlan-gpe.c
+./print-usb.c:144:2: warning: Value stored to 'direction' is never read [deadcode.DeadStores]
+  144 |         direction = -1;
+      |         ^           ~~
+1 warning generated.
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-vxlan.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-wb.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-whois.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-zep.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-zephyr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./print-zeromq.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./signature.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./strtoaddr.c
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2 -c ./util-print.c
+./print-vtp.c:197:2: warning: Value stored to 'tptr' is never read [deadcode.DeadStores]
+  197 |         tptr += VTP_MD5_DIGEST_LEN;
+      |         ^       ~~~~~~~~~~~~~~~~~~
+1 warning generated.
+./print-wb.c:344:2: warning: Value stored to 'len' is never read [deadcode.DeadStores]
+  344 |         len -= sizeof(*rrep);
+      |         ^      ~~~~~~~~~~~~~
+./print-wb.c:367:2: warning: Value stored to 'len' is never read [deadcode.DeadStores]
+  367 |         len -= sizeof(*dop);
+      |         ^      ~~~~~~~~~~~~
+2 warnings generated.
+./print-rsvp.c:762:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  762 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:763:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  763 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:776:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  776 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:777:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  777 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:788:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  788 |                 obj_tlen-=36;
+      |                 ^         ~~
+./print-rsvp.c:789:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  789 |                 obj_tptr+=36;
+      |                 ^         ~~
+./print-rsvp.c:800:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  800 |                 obj_tlen-=26;
+      |                 ^         ~~
+./print-rsvp.c:801:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  801 |                 obj_tptr+=26;
+      |                 ^         ~~
+./print-rsvp.c:811:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  811 |                 obj_tlen-=12;
+      |                 ^         ~~
+./print-rsvp.c:812:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  812 |                 obj_tptr+=12;
+      |                 ^         ~~
+./print-rsvp.c:823:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  823 |                 obj_tlen-=12;
+      |                 ^         ~~
+./print-rsvp.c:824:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  824 |                 obj_tptr+=12;
+      |                 ^         ~~
+./print-rsvp.c:839:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  839 |                 obj_tlen-=sizeof(nd_ipv4);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:840:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  840 |                 obj_tptr+=sizeof(nd_ipv4);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:848:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  848 |                 obj_tlen-=sizeof(nd_ipv6);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:849:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  849 |                 obj_tptr+=sizeof(nd_ipv6);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:864:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  864 |                 obj_tlen-=sizeof(nd_ipv4);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:865:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  865 |                 obj_tptr+=sizeof(nd_ipv4);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:873:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  873 |                 obj_tlen-=sizeof(nd_ipv6);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:874:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  874 |                 obj_tptr+=sizeof(nd_ipv6);
+      |                 ^         ~~~~~~~~~~~~~~~
+./print-rsvp.c:899:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  899 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:900:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  900 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:911:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  911 |                 obj_tlen-=12;
+      |                 ^         ~~
+./print-rsvp.c:912:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  912 |                 obj_tptr+=12;
+      |                 ^         ~~
+./print-rsvp.c:930:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  930 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:931:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  931 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:947:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  947 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:948:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  948 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:957:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  957 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:958:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  958 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:971:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  971 |                 obj_tlen-=40;
+      |                 ^         ~~
+./print-rsvp.c:972:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  972 |                 obj_tptr+=40;
+      |                 ^         ~~
+./print-rsvp.c:981:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  981 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:982:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  982 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:995:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+  995 |                 obj_tlen-=16;
+      |                 ^         ~~
+./print-rsvp.c:996:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+  996 |                 obj_tptr+=16;
+      |                 ^         ~~
+./print-rsvp.c:1034:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1034 |                 obj_tlen-=12;
+      |                 ^         ~~
+./print-rsvp.c:1035:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1035 |                 obj_tptr+=12;
+      |                 ^         ~~
+./print-rsvp.c:1051:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1051 |                 obj_tlen-=12;
+      |                 ^         ~~
+./print-rsvp.c:1052:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1052 |                 obj_tptr+=12;
+      |                 ^         ~~
+./print-rsvp.c:1073:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1073 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1074:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1074 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1165:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1165 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:1166:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1166 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1182:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1182 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:1183:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1183 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1204:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1204 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1205:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1205 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1231:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1231 |                 obj_tlen-=4+namelen;
+      |                 ^         ~~~~~~~~~
+./print-rsvp.c:1232:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1232 |                 obj_tptr+=4+namelen;
+      |                 ^         ~~~~~~~~~
+./print-rsvp.c:1384:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1384 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1396:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1396 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:1397:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1397 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:1413:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1413 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1414:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1414 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1472:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1472 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:1473:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1473 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1482:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1482 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:1483:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1483 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:1492:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1492 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:1493:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1493 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:1502:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1502 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:1503:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1503 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:1516:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1516 |                 obj_tlen-=40;
+      |                 ^         ~~
+./print-rsvp.c:1517:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1517 |                 obj_tptr+=40;
+      |                 ^         ~~
+./print-rsvp.c:1526:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1526 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:1527:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1527 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1540:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1540 |                 obj_tlen-=16;
+      |                 ^         ~~
+./print-rsvp.c:1541:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1541 |                 obj_tptr+=16;
+      |                 ^         ~~
+./print-rsvp.c:1568:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1568 |                 obj_tlen-=sizeof(struct rsvp_obj_frr_t);
+      |                 ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-rsvp.c:1569:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1569 |                 obj_tptr+=sizeof(struct rsvp_obj_frr_t);
+      |                 ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-rsvp.c:1586:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1586 |                 obj_tlen-=16;
+      |                 ^         ~~
+./print-rsvp.c:1587:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1587 |                 obj_tptr+=16;
+      |                 ^         ~~
+./print-rsvp.c:1621:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1621 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1622:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1622 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1660:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1660 |                 obj_tlen-=8;
+      |                 ^         ~
+./print-rsvp.c:1661:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1661 |                 obj_tptr+=8;
+      |                 ^         ~
+./print-rsvp.c:1686:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1686 |                 obj_tlen-=20;
+      |                 ^         ~~
+./print-rsvp.c:1687:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1687 |                 obj_tptr+=20;
+      |                 ^         ~~
+./print-rsvp.c:1787:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1787 |                 obj_tlen+=sizeof(struct rsvp_obj_integrity_t);
+      |                 ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-rsvp.c:1788:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1788 |                 obj_tptr+=sizeof(struct rsvp_obj_integrity_t);
+      |                 ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-rsvp.c:1803:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1803 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1804:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1804 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1832:7: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1832 |                     obj_tlen-=12;
+      |                     ^         ~~
+./print-rsvp.c:1833:7: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1833 |                     obj_tptr+=12;
+      |                     ^         ~~
+./print-rsvp.c:1863:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1863 |                 obj_tlen-=4;
+      |                 ^         ~
+./print-rsvp.c:1864:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1864 |                 obj_tptr+=4;
+      |                 ^         ~
+./print-rsvp.c:1872:17: warning: Value stored to 'obj_tlen' is never read [deadcode.DeadStores]
+ 1872 |                 obj_tlen-=16;
+      |                 ^         ~~
+./print-rsvp.c:1873:17: warning: Value stored to 'obj_tptr' is never read [deadcode.DeadStores]
+ 1873 |                 obj_tptr+=16;
+      |                 ^         ~~
+89 warnings generated.
+./print-snmp.c:662:2: warning: Value stored to 'p' is never read [deadcode.DeadStores]
+  662 |         p += elem->asnlen;
+      |         ^    ~~~~~~~~~~~~
+./print-snmp.c:663:2: warning: Value stored to 'len' is never read [deadcode.DeadStores]
+  663 |         len -= elem->asnlen;
+      |         ^      ~~~~~~~~~~~~
+./print-snmp.c:1283:8: warning: Although the value stored to 'count' is used in the enclosing expression, the value is never actually read from 'count' [deadcode.DeadStores]
+ 1283 |                 if ((count = asn1_parse(ndo, np, length, &elem)) < 0)
+      |                      ^       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-snmp.c:1548:7: warning: Although the value stored to 'count' is used in the enclosing expression, the value is never actually read from 'count' [deadcode.DeadStores]
+ 1548 |         if ((count = asn1_parse(ndo, np, length, &elem)) < 0)
+      |              ^       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-snmp.c:1638:7: warning: Although the value stored to 'count' is used in the enclosing expression, the value is never actually read from 'count' [deadcode.DeadStores]
+ 1638 |         if ((count = asn1_parse(ndo, np, length, &elem)) < 0)
+      |              ^       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+./print-snmp.c:1721:9: warning: Value stored to 'np' is never read [deadcode.DeadStores]
+ 1721 |         np += count;
+      |         ^     ~~~~~
+./print-snmp.c:1742:7: warning: Although the value stored to 'count' is used in the enclosing expression, the value is never actually read from 'count' [deadcode.DeadStores]
+ 1742 |         if ((count = asn1_parse(ndo, np, length, &elem)) < 0)
+      |              ^       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+7 warnings generated.
+./print-rx.c:1114:3: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+ 1114 |                 bp += sizeof(int32_t);
+      |                 ^     ~~~~~~~~~~~~~~~
+./print-rx.c:1632:4: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+ 1632 |                         bp += sizeof(uint32_t);
+      |                         ^     ~~~~~~~~~~~~~~~~
+./print-rx.c:2536:4: warning: Value stored to 'bp' is never read [deadcode.DeadStores]
+ 2536 |                         bp += sizeof(uint32_t);
+      |                         ^     ~~~~~~~~~~~~~~~~
+3 warnings generated.
+ar cr libnetdissect.a addrtoname.o addrtostr.o af.o ascii_strcasecmp.o checksum.o cpack.o gmpls.o in_cksum.o ipproto.o l2vpn.o machdep.o netdissect.o netdissect-alloc.o nlpid.o ntp.o oui.o parsenfsfh.o print.o print-802_11.o print-802_15_4.o print-ah.o print-ahcp.o print-aodv.o print-aoe.o print-ap1394.o print-arcnet.o print-arista.o print-arp.o print-ascii.o print-atalk.o print-atm.o print-babel.o print-bcm-li.o print-beep.o print-bfd.o print-bgp.o print-bootp.o print-brcmtag.o print-bt.o print-calm-fast.o print-carp.o print-cdp.o print-cfm.o print-chdlc.o print-cip.o print-cnfp.o print-dccp.o print-decnet.o print-dhcp6.o print-domain.o print-dsa.o print-dtp.o print-dvmrp.o print-eap.o print-egp.o print-eigrp.o print-enc.o print-esp.o print-ether.o print-fddi.o print-forces.o print-fr.o print-frag6.o print-ftp.o print-geneve.o print-geonet.o print-gre.o print-hncp.o print-hsrp.o print-http.o print-icmp.o print-icmp6.o print-igmp.o print-igrp.o print-ip-demux.o print-ip.o print-ip6.o print-ip6opts.o print-ipcomp.o print-ipfc.o print-ipnet.o print-ipoib.o print-ipx.o print-isakmp.o print-isoclns.o print-juniper.o print-krb.o print-l2tp.o print-lane.o print-ldp.o print-lisp.o print-llc.o print-lldp.o print-lmp.o print-loopback.o print-lspping.o print-lwapp.o print-lwres.o print-m3ua.o print-macsec.o print-mobile.o print-mobility.o print-mpcp.o print-mpls.o print-mptcp.o print-msdp.o print-msnlb.o print-nflog.o print-nfs.o print-nsh.o print-ntp.o print-null.o print-olsr.o print-openflow-1.0.o print-openflow-1.3.o print-openflow.o print-ospf.o print-ospf6.o print-pflog.o print-pgm.o print-pim.o print-pktap.o print-ppi.o print-ppp.o print-pppoe.o print-pptp.o print-ptp.o print-radius.o print-raw.o print-realtek.o print-resp.o print-rip.o print-ripng.o print-rpki-rtr.o print-rsvp.o print-rt6.o print-rtsp.o print-rx.o print-sctp.o print-sflow.o print-sip.o print-sl.o print-sll.o print-slow.o print-smtp.o print-snmp.o print-someip.o print-ssh.o print-stp.o print-sunatm.o print-sunrpc.o print-symantec.o print-syslog.o print-tcp.o print-telnet.o print-tftp.o print-timed.o print-tipc.o print-token.o print-udld.o print-udp.o print-unsupported.o print-usb.o print-vjc.o print-vqp.o print-vrrp.o print-vsock.o print-vtp.o print-vxlan-gpe.o print-vxlan.o print-wb.o print-whois.o print-zep.o print-zephyr.o print-zeromq.o signature.o strtoaddr.o util-print.o  
+ranlib libnetdissect.a
+/usr/share/clang/scan-build-18/bin/../libexec/ccc-analyzer -I. -I../libpcap   -DHAVE_CONFIG_H   -g -O2  -o tcpdump fptype.o tcpdump.o libnetdissect.a ../libpcap/libpcap.a   
+scan-build: Analysis run complete.
+scan-build: 93 bugs found.
+scan-build: Run 'scan-view /home/hieudearmer/ss-tcpdump/build/injected-scan/reports/2026-12-13-182408-4337-1' to examine bug reports.

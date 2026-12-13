@@ -1,0 +1,40 @@
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ascii.c:145: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-cnfp.c:424: warning: invalidPrintfArgType_uint: %u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-cnfp.c:424: warning: invalidPrintfArgType_uint: %u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-babel.c:151: warning: invalidPrintfArgType_uint: %u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-babel.c:179: warning: invalidPrintfArgType_uint: %u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-babel.c:179: warning: invalidPrintfArgType_uint: %u in format string (no. 2) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-domain.c:894: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-bgp.c:744: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-l2tp.c:507: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-l2tp.c:534: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ntp.c:414: error: uninitvar: Uninitialized variable: _u
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-802_15_4.c:1592: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-nfs.c:346: warning: invalidPrintfArgType_uint: %u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ptp.c:505: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ptp.c:539: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ptp.c:616: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-ptp.c:648: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-someip.c:131: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-smb.c:306: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-smb.c:1055: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1036: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1114: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1324: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1458: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1574: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1659: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1848: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1934: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:1991: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2181: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2319: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2404: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2454: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2573: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2642: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-rx.c:2832: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-snmp.c:662: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-snmp.c:1721: warning: uselessAssignmentPtrArg: Assignment of function parameter has no effect outside the function. Did you forget dereferencing it?
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-snmp.c:1345: warning: invalidPrintfArgType_uint: %u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
+/home/hieudearmer/ss-tcpdump/injected/tcpdump-4.99.7/print-snmp.c:1351: warning: invalidPrintfArgType_uint: %u in format string (no. 1) requires 'unsigned int' but the argument type is 'signed int'.
