@@ -1,0 +1,22 @@
+# Danh sách lần chạy chính thức của vai 2: <phiên bản> <cấu hình> <lần>
+# queue.sh lấy từng dòng từ trên xuống, nhân nào rảnh thì nhận dòng kế tiếp.
+# Lần 24 giờ để đầu danh sách để nó bắt đầu sớm nhất.
+# Cấu hình inj (bản cấy lỗi) cần chạy dynamic/aflpp/build_injected.sh trước.
+# Cấu hình noasan cần biến thể AFL++ không ASan (chờ vai 1 chốt tên, đặt NOASAN_VARIANT).
+# Dòng nào thiếu binary sẽ bị bỏ qua và ghi vào queue.log, chạy lại sau bằng run_official.sh.
+4.9.2 asan24h 1
+4.9.2 asan 1
+4.99.7 asan 1
+4.9.2 asan 2
+4.99.7 asan 2
+4.9.2 asan 3
+4.99.7 asan 3
+4.99.7 inj 1
+4.9.2 noasan 1
+4.99.7 noasan 1
+4.9.2 noasan 2
+4.99.7 noasan 2
+4.9.2 noasan 3
+4.99.7 noasan 3
+4.9.2 cmin 1
+4.9.2 empty 1
